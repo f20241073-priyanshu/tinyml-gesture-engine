@@ -1,0 +1,15 @@
+# PlatformIO build output
+.pio/
+.vscode/
+
+# Python
+ml/venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Large / regenerable files (remove a line to commit that file)
+ml/dataset.npz
+ml/*.keras
