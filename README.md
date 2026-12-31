@@ -121,7 +121,7 @@ Full-integer post-training quantization with 200 representative training windows
 | `.tflite` file | 17.4 KB | **11.1 KB** |
 | Test accuracy | 96.5% | **96.3%** (−0.2 points) |
 
-Input quantization: $q = \operatorname{round}(x/0.0626) - 1$. Output: $p = (q + 128)/256$.
+Input quantization: $q = \mathrm{round}(x/0.0626) - 1$. Output: $p = (q + 128)/256$.
 Ops the firmware registers: `CONV_2D, EXPAND_DIMS, FULLY_CONNECTED, MAX_POOL_2D, MEAN, RESHAPE, SOFTMAX`. Keras `Conv1D` becomes `EXPAND_DIMS → CONV_2D → RESHAPE`, and global average pooling becomes `MEAN`.
 
 ### 5. On-device inference (Phase 6)
